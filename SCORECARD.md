@@ -2,9 +2,9 @@
 
 Forecasts are made before each NYSE session, fingerprinted (SHA-256) and timestamped (RFC 3161 and OpenTimestamps) before the market opens. See VERIFY.md to check any day.
 
-- Sessions in the ledger: 32 (21 live, 11 practice)
+- Sessions in the ledger: 33 (22 live, 11 practice)
 - Live since: 2026-11-03
-- Last session: 2026-12-02
+- Last session: 2026-12-03
 
 **Forecast contents and scores are withheld for now** while the data license for publishing them is confirmed. Every forecast is already fingerprinted and timestamped, so when the contents are released anyone can check they were made before the session.
 
@@ -12,12 +12,12 @@ Forecasts are made before each NYSE session, fingerprinted (SHA-256) and timesta
 
 | entity | model | level | metric | value | n | 95% CI | p | note |
 |---|---|---|---|---|---|---|---|---|
-|  | LIVE |  | sessions_ok | 21 | 21 |  |  |  |
-|  | LIVE |  | sessions_partial | 0 | 21 |  |  |  |
-|  | LIVE |  | sessions_late | 0 | 21 |  |  |  |
-|  | LIVE |  | sessions_missed | 0 | 21 |  |  |  |
-|  | LIVE |  | sessions_unscored | 0 | 21 |  |  |  |
-|  | LIVE |  | uptime | 100.0% | 21 |  |  | share of sessions with an on-time, complete forecast |
+|  | LIVE |  | sessions_ok | 22 | 22 |  |  |  |
+|  | LIVE |  | sessions_partial | 0 | 22 |  |  |  |
+|  | LIVE |  | sessions_late | 0 | 22 |  |  |  |
+|  | LIVE |  | sessions_missed | 0 | 22 |  |  |  |
+|  | LIVE |  | sessions_unscored | 0 | 22 |  |  |  |
+|  | LIVE |  | uptime | 100.0% | 22 |  |  | share of sessions with an on-time, complete forecast |
 |  | PRACTICE |  | sessions_ok | 11 | 11 |  |  |  |
 |  | PRACTICE |  | sessions_partial | 0 | 11 |  |  |  |
 |  | PRACTICE |  | sessions_late | 0 | 11 |  |  |  |
